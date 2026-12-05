@@ -1,18 +1,22 @@
-&#x20;\<div align="center">
+<p align="center">
+  <img src="images/logo.png" width="180" alt="Bus Money Editor Logo">
+</p>
 
-\<img src="images/logo.png" width="180" alt="Bus Money Editor Logo">
+<h1 align="center">🚌 Bus Money Editor for Android</h1>
 
-# 🚌 Bus Money Editor for Android
+<p align="center">
+  <img src="https://img.shields.io/badge/Version-1.0-blue?style=for-the-badge" alt="Version">
+  <img src="https://img.shields.io/badge/Release-04--12--2026-red?style=for-the-badge" alt="Release">
+  <img src="https://img.shields.io/badge/Platform-Android-green?style=for-the-badge" alt="Platform">
+  <img src="https://img.shields.io/badge/Status-Released-success?style=for-the-badge" alt="Status">
+  <img src="https://img.shields.io/badge/License-RG%20Studio-orange?style=for-the-badge" alt="License">
+</p>
 
-**Android Save Game Money Editor for Bus Company Manager**
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Version-1.0-blue?style=for-the-badge](https://img.shields.io/badge/Version-1.0-blue?style=for-the-badge)" alt="Version">   \<img src="[https://img.shields.io/badge/Release-04--12--2026-red?style=for-the-badge](https://img.shields.io/badge/Release-04--12--2026-red?style=for-the-badge)" alt="Release">   \<img src="[https://img.shields.io/badge/Platform-Android-green?style=for-the-badge](https://img.shields.io/badge/Platform-Android-green?style=for-the-badge)" alt="Platform">   \<img src="[https://img.shields.io/badge/Status-Released-success?style=for-the-badge](https://img.shields.io/badge/Status-Released-success?style=for-the-badge)" alt="Status">   \<img src="[https://img.shields.io/badge/License-RG%20Studio-orange?style=for-the-badge](https://img.shields.io/badge/License-RG%20Studio-orange?style=for-the-badge)" alt="License"> \</p>
-
-**Developed by RG Studio**
-
-*Official Home of RG Studio*
-
-\</div>
+<p align="center">
+  <b>Android Save Game Money Editor for Bus Company Manager</b>
+  <br>
+  Developed by RG Studio
+</p>
 
 ---
 
