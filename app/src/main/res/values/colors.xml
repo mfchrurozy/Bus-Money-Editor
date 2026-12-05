@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_main">#0D101B</color>
+    <color name="bg_card">#192233</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#A0AABF</color>
+    <color name="money_green">#25D69A</color>
+    <color name="button_bg">#3A4150</color>
+    <color name="button_pressed">#4B5363</color>
+</resources>

@@ -1,0 +1,83 @@
+
+plugins {
+    id 'com.android.application'
+    id 'com.google.gms.google-services'
+    
+}
+
+android {
+    namespace 'com.rgstudio.busmoneyeditor'
+    compileSdk 34
+    
+    defaultConfig {
+        applicationId "com.rgstudio.busmoneyeditor"
+        minSdk 28
+        targetSdk 34
+        versionCode 18
+        versionName "1.9"
+        
+        signingConfigs {
+        release {
+            // Pastikan file .jks berada di dalam folder modul 'app/'
+            storeFile file("brokaphub-key.jks")
+            storePassword "test1234"
+            keyAlias "brokaphub"
+            keyPassword "test1234"
+
+            // ✅ AKTIFKAN SCHEME V1, V2, DAN V3
+            v1SigningEnabled true  // Wajib untuk kompatibilitas Android lama (API < 24)
+            v2SigningEnabled true  // Wajib untuk Android 7.0+ (API 24+), lebih aman & cepat
+            
+            // Catatan: v3 diaktifkan otomatis oleh AGP jika v2 = true.
+            // Jika Anda menggunakan AGP sangat baru, v4 juga bisa diaktifkan dengan:
+          // v4SigningEnabled true
+        }
+    }
+        
+        vectorDrawables { 
+            useSupportLibrary true
+        }
+    }
+
+    buildTypes {
+        release {
+          
+            signingConfig signingConfigs.release
+        }
+    }
+    
+    buildscript {
+    dependencies {
+        classpath("com.google.gms:google-services:4.4.1")
+    }
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+        
+    }
+    
+
+    buildFeatures {
+        viewBinding true
+        
+    }
+    
+}
+
+dependencies {
+
+
+    implementation("com.google.android.material:material:1.9.0")
+    implementation("androidx.appcompat:appcompat:1.6.1")
+    implementation("androidx.constraintlayout:constraintlayout:2.1.4")
+    implementation("dev.rikka.shizuku:api:13.1.5")
+    implementation("com.google.firebase:firebase-bom:35.2.0")
+    implementation("dev.rikka.shizuku:provider:13.1.5")
+}

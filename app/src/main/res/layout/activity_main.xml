@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D101B"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="BUS MONEY EDITOR"
+            android:textColor="#FFFFFF"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="ROOT + SHIZUKU • SAVE MANAGER"
+            android:textColor="#A0AABF"
+            android:textSize="12sp" />
+
+        <!-- Card Uang Perusahaan -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="UANG PERUSAHAAN"
+                android:textColor="#A0AABF"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/tv_saldo_display"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Rp 0"
+                android:textColor="#25D69A"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Input Ubah Saldo -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="UBAH SALDO"
+            android:textColor="#A0AABF"
+            android:textSize="12sp" />
+
+        <EditText
+            android:id="@+id/et_saldo_input"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_card"
+            android:hint="Masukkan nominal..."
+            android:inputType="number"
+            android:paddingHorizontal="16dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#555B66"
+            android:textSize="16sp" />
+
+        <!-- Tombol Fitur (Warna Abu-abu sesuai screenshot) -->
+        <Button
+            android:id="@+id/btn_baca_saldo"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#3A4150"
+            android:text="BACA SALDO"
+            android:textColor="#FFFFFF"
+            android:textAllCaps="false"/>
+
+        <Button
+            android:id="@+id/btn_simpan_uang"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#3A4150"
+            android:text="SIMPAN UANG"
+            android:textColor="#FFFFFF"
+            android:textAllCaps="false"/>
+
+        <Button
+            android:id="@+id/btn_backup_save"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#3A4150"
+            android:text="BACKUP SAVE"
+            android:textColor="#FFFFFF"
+            android:textAllCaps="false"/>
+
+        <Button
+            android:id="@+id/btn_restore_backup"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#3A4150"
+            android:text="RESTORE BACKUP"
+            android:textColor="#FFFFFF"
+            android:textAllCaps="false"/>
+
+        <Button
+            android:id="@+id/btn_hubungkan_shizuku"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#3A4150"
+            android:text="HUBUNGKAN SHIZUKU"
+            android:textColor="#FFFFFF"
+            android:textAllCaps="false"/>
+
+        <!-- Status Info (Persis seperti di gambar: "Save terbaca • Mode Root") -->
+        <TextView
+            android:id="@+id/tv_status_info"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Status: Menunggu..."
+            android:textColor="#A0AABF"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+</ScrollView>
