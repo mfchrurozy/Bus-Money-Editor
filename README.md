@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/logo.png" width="180" alt="Bus Money Editor Logo">
+  <img src="logo.png" width="180" alt="Bus Money Editor Logo">
 </p>
 
 <h1 align="center">🚌 Bus Money Editor for Android</h1>
