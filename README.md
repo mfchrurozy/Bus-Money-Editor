@@ -18,7 +18,6 @@
   Developed by RG Studio
 </p>
 
----
 
 ## 📱 About
 
@@ -61,8 +60,8 @@ Tambahkan screenshot aplikasi pada folder `screenshots/`.
 
 ### Bus Money Editor v1.0
 
-\<details>
-\<summary>\<b>Release Information\</b>\</summary>
+<details>
+<summary>\<b>Release Information\</b>\</summary>
 
 - Version: 1.0
 - Release Date: 04 December 2026
@@ -70,7 +69,7 @@ Tambahkan screenshot aplikasi pada folder `screenshots/`.
 - Format: APK
 - Release: Initial Release
 
-\</details>
+</details>
 
 **Download:** [GitHub Releases](../../releases)
 
@@ -108,7 +107,7 @@ Download APK terbaru melalui halaman GitHub Releases.
 
 ### Version 1.0 – Initial Release
 
-\<badge color="success">Released\</badge> \<badge color="info">04 December 2026\</badge>
+<badge color="success">Released\</badge> \<badge color="info">04 December 2026\</badge>
 
 - Rilis perdana Bus Money Editor untuk Android.
 - Memperkenalkan fitur Money Editor.
@@ -127,7 +126,7 @@ Download APK terbaru melalui halaman GitHub Releases.
 
 ## 👨‍💻 Developer
 
-\<div align="center">
+<div align="center">
 
 # RG STUDIO
 
@@ -135,7 +134,7 @@ Download APK terbaru melalui halaman GitHub Releases.
 
 🌐 Website: [https://rgstudio.apk.com/](https://rgstudio.apk.com/)
 
-\</div>
+</div>
 
 ## ⭐ Support the Project
 
@@ -148,7 +147,7 @@ Jika kamu menyukai proyek ini:
 
 ---
 
-\<div align="center">
+<div align="center">
 
 **© 2026 RG Studio. All Rights Reserved.**
 
@@ -156,4 +155,4 @@ Jika kamu menyukai proyek ini:
 
 **Made with ❤️ by RG Studio**
 
-\</div>
+</div>
