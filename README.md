@@ -5,8 +5,8 @@
 <h1 align="center">🚌 Bus Money Editor for Android</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-1.0-blue?style=for-the-badge" alt="Version">
-  <img src="https://img.shields.io/badge/Release-04--12--2026-red?style=for-the-badge" alt="Release">
+  <img src="https://img.shields.io/badge/Version-2.0-blue?style=for-the-badge" alt="Version">
+  <img src="https://img.shields.io/badge/Release-05--12--2026-red?style=for-the-badge" alt="Release">
   <img src="https://img.shields.io/badge/Platform-Android-green?style=for-the-badge" alt="Platform">
   <img src="https://img.shields.io/badge/Status-Released-success?style=for-the-badge" alt="Status">
   <img src="https://img.shields.io/badge/License-RG%20Studio-orange?style=for-the-badge" alt="License">
@@ -31,9 +31,10 @@ Aplikasi ini hadir dengan tampilan modern, sederhana, dan mudah digunakan untuk 
 | ---------------- | ----------------------------- |
 | Application Name | Bus Money Editor              |
 | Developer        | RG Studio                     |
-| Version          | 1.0                           |
-| Release Date     | 4 December 2026               |
+| Version          | 2.0                           |
+| Release Date     | 5 December 2026               |
 | Platform         | Android                       |
+| Minimum SDK 28   |(Android 9.0 Pie)                |                       |
 | File Format      | APK                           |
 | Category         | Game Tools / Save Game Editor |
 | Release Type     | Initial Release               |
