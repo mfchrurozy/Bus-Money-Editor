@@ -51,7 +51,7 @@ Aplikasi ini hadir dengan tampilan modern, sederhana, dan mudah digunakan untuk 
 
 ## 📸 Screenshots
 
-Tambahkan screenshot aplikasi pada folder `screenshots/`.
+Tambahkan screenshot aplikasi pada folder `screenshots/Screenshot_20261206_210915_Bus Money Editor.jpg`.
 
 | Home Screen | Money Editor |
 | ----------- | ------------ |
