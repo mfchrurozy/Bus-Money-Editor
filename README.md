@@ -158,7 +158,7 @@ Klik link berikut untuk bergabung ke grup WhatsApp kami:
 
 atau scan QR code di bawah ini:
 
-![QR Code WhatsApp Group](link-qr-code-anda.png)
+![QR Code WhatsApp Group](link-qr-code-anda.jpg)
 
 ### 💬 Apa yang Bisa Anda Dapatkan?
 
