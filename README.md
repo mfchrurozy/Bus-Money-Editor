@@ -146,6 +146,27 @@ Jika kamu menyukai proyek ini:
 - 🐛 Laporkan bug melalui GitHub Issues.
 - 📢 Bagikan proyek ini kepada komunitas Bus Company Manager.
 
+- ## 🤝 Bergabung dengan Komunitas
+
+Kami memiliki grup komunitas di WhatsApp untuk diskusi, berbagi pengetahuan, dan networking. Silakan bergabung!
+
+### 📱 Cara Bergabung
+
+Klik link berikut untuk bergabung ke grup WhatsApp kami:
+
+[👉 Join Grup WhatsApp](https://chat.whatsapp.com/Lr1Qk3o0eTyE9vVxmt9Zyg?s=cl&p=a&iam=2)
+
+atau scan QR code di bawah ini:
+
+![QR Code WhatsApp Group](link-qr-code-anda.png)
+
+### 💬 Apa yang Bisa Anda Dapatkan?
+
+- 🎯 Diskusi tentang [topik komunitas]
+- 💡 Berbagi tips dan trik
+- 🤝 Networking dengan member lainnya
+-
+
 ---
 
 <div align="center">
